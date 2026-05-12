@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+groq
+chromadb
+sentence-transformers
+nltk
