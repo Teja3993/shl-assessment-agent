@@ -1,4 +1,4 @@
-# 🧠 SHL Conversational Assessment Agent
+# 🧠 Conversational Assessment Agent
 
 A deterministic Retrieval-Augmented Generation (RAG) microservice designed to navigate the SHL Assessment Catalog through multi-turn conversational search and recommendation.
 
